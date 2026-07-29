@@ -8,7 +8,7 @@ package com.mycompany.reserva_hotel.model;
  *
  * @author letbu
  */
-import java.time.LocalDate;
+import java.util.Date;
 import java.time.LocalDateTime;
 
 public class Reserva {
@@ -46,19 +46,19 @@ public class Reserva {
         this.funcionario = funcionario;
     }
 
-    public LocalDate getDataCheckin() {
+    public Date getDataCheckin() {
         return dataCheckin;
     }
 
-    public void setDataCheckin(LocalDate dataCheckin) {
+    public void setDataCheckin(Date dataCheckin) {
         this.dataCheckin = dataCheckin;
     }
 
-    public LocalDate getDataCheckout() {
+    public Date getDataCheckout() {
         return dataCheckout;
     }
 
-    public void setDataCheckout(LocalDate dataCheckout) {
+    public void setDataCheckout(Date dataCheckout) {
         this.dataCheckout = dataCheckout;
     }
 
@@ -88,8 +88,8 @@ public class Reserva {
     private Hospede hospede;
     private Quarto quarto;
     private Funcionario funcionario;
-    private LocalDate dataCheckin;
-    private LocalDate dataCheckout;
+    private Date dataCheckin;
+    private Date dataCheckout;
     private double valorTotal;
     private String status;
     private LocalDateTime dataCriada;

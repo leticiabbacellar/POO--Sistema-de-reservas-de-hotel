@@ -26,6 +26,14 @@ public class TipoQuarto {
     public void setNome(String nome) {
         this.nome = nome;
     }
+    
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
 
     public int getCapacidade() {
         return capacidade;
@@ -43,7 +51,7 @@ public class TipoQuarto {
         this.precoDiaria = precoDiaria;
     }
     private String nome;
-    private descricao;
+    private String descricao;
     private int capacidade;
     private double precoDiaria;
     
