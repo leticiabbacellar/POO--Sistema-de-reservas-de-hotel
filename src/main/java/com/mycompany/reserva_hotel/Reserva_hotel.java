@@ -1,16 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.reserva_hotel;
 
-/**
- *
- * @author letbu
- */
-public class Reserva_hotel {
+import com.mycompany.reserva_hotel.view.TelaLogin;
+import javax.swing.SwingUtilities;
 
+public class Reserva_hotel {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        SwingUtilities.invokeLater(() -> new TelaLogin().setVisible(true));
     }
 }
