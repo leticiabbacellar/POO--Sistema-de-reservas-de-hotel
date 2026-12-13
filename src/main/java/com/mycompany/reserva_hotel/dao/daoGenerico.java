@@ -14,9 +14,9 @@ public class daoGenerico {
     
     
         public static Connection getConexao() throws SQLException, ClassNotFoundException {
-        String USUARIO = "root";
-        String SENHA = "123456";
-        String URL_BANCO = "jdbc:mysql://localhost:3306/hotel_reservas";
+        String USUARIO = "*******";
+        String SENHA = "*******";
+        String URL_BANCO = "*******";
         //Faz com que a classe seja carregada pela JVM
         Class.forName("com.mysql.cj.jdbc.Driver");
 
